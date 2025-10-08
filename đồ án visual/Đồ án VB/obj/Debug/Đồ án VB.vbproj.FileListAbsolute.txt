@@ -1,0 +1,14 @@
+D:\Đồ án VB\Đồ án VB\bin\Debug\Đồ án VB.exe.config
+D:\Đồ án VB\Đồ án VB\bin\Debug\Đồ án VB.exe
+D:\Đồ án VB\Đồ án VB\bin\Debug\Đồ án VB.pdb
+D:\Đồ án VB\Đồ án VB\bin\Debug\Đồ án VB.xml
+D:\Đồ án VB\Đồ án VB\obj\Debug\Đồ án VB.vbproj.AssemblyReference.cache
+D:\Đồ án VB\Đồ án VB\obj\Debug\Đồ_án_VB.Form1.resources
+D:\Đồ án VB\Đồ án VB\obj\Debug\Đồ_án_VB.Resources.resources
+D:\Đồ án VB\Đồ án VB\obj\Debug\Đồ án VB.vbproj.GenerateResource.cache
+D:\Đồ án VB\Đồ án VB\obj\Debug\Đồ án VB.vbproj.CoreCompileInputs.cache
+D:\Đồ án VB\Đồ án VB\obj\Debug\Đồ án VB.exe
+D:\Đồ án VB\Đồ án VB\obj\Debug\Đồ án VB.xml
+D:\Đồ án VB\Đồ án VB\obj\Debug\Đồ án VB.pdb
+D:\Đồ án VB\Đồ án VB\obj\Debug\Đồ án VB.exe.config
+D:\Đồ án VB\Đồ án VB\obj\Debug\Đồ_án_VB.Form2.resources
